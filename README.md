@@ -32,7 +32,7 @@ The phone heads are still there: `src/MauiPlanets` targets `net11.0-android`, `n
    / `Microsoft.Maui.Dependencies` packages replaced by `Microsoft.Maui.Controls` 11.0.0.
 2. **`src/MauiPlanets/MauiProgram.cs`** — `CreateMauiApp` takes an optional `Action<MauiAppBuilder>` so a host
    can add its own setup. The phone heads call it with no argument, as before.
-3. **`src/MauiPlanets.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo` package and
+3. **`src/MauiPlanets.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo.Maui` package and
    one line in `Program.cs`:
 
    ```csharp
