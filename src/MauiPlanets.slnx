@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="MauiPlanets.Browser/MauiPlanets.Browser.csproj" />
   <Project Path="MauiPlanets.Web/MauiPlanets.Web.csproj" />
   <Project Path="MauiPlanets/MauiPlanets.csproj" />
 </Solution>
